@@ -23,7 +23,7 @@
 
 | 開催日時 | イベントタイトル |
 | --- | --- |
-| 2023/05/27 15:30 | 第11回 Lightning Talk Event by LECS |
+| 2023/05/27 15:30 | [第11回 Lightning Talk Event by LECS](https://github.com/13c5/general/wiki/%E7%AC%AC11%E5%9B%9E-Lightning-Talk-Event-by-LECS) |
 | 2023/04/22 15:30 | [第10回 Lightning Talk Event by LECS](https://github.com/13c5/general/wiki/%E7%AC%AC10%E5%9B%9E-Lightning-Talk-Event-by-LECS) |
 | 2023/03/25 15:30 | 第9回 Lightning Talk Event by LECS |
 | 2023/02/11 15:30 | 第8回 Lightning Talk Event by LECS |
