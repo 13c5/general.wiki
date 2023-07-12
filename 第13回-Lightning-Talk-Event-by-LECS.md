@@ -4,5 +4,6 @@
   * 開催場所：青木研究室 (情報棟 7F) + Discord
 
 |  発表時間  |  発表者  | 発表題名 |
-| --- | --- | --- |
-|     |     |     |
+| 15:30-15:50 | ADACHI Yuya | Productivity System |
+| 16:00-16:20 | KUBONO Yudai | Logic of Action: STIT Logic |
+| 16:30-16:50 | HASEGAWA Akira | 話題のSNS Misskeyについて |
