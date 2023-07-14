@@ -39,7 +39,7 @@
 
 ## 4. スライドアーカイブ
 
-　過去の発表スライドは，[Google Drive](https://drive.google.com/drive/folders/1EceSsUmva5G3F94vyfgP3sZOsyuW4-hk) にアーカイブされています。
+　過去の発表スライドは，[リポジトリ](https://github.com/13c5/general/tree/main/archive) にアーカイブされています。
 
 ## 5. 注意事項
 
