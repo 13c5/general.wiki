@@ -8,3 +8,4 @@
 | 15:30-15:50 | ADACHI Yuya | Productivity System |
 | 16:00-16:20 | KUBONO Yudai | Logic of Action: STIT Logic |
 | 16:30-16:50 | HASEGAWA Akira | 話題のSNS Misskeyについて |
+| 17:00-17:20 | SAITO Teppei | ペアノ算術の無矛盾性証明 |
