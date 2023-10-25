@@ -9,7 +9,6 @@
 16:00-16:20 | ISHII Akira | ChatGPTの仕組みを理解したい！②
 16:30-16:50 | SAKAI Yoshihiro | ChatGPTの仕組みを理解したい！③
 17:00-17:20 | ADACHI Yuya | Home Lab：バックアップ編
-17:30-17:50 |   |  
 
 
 
