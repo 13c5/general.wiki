@@ -8,5 +8,5 @@
 | 15:30-15:50 | KUBONO Yudai | Historical Overview of Modal Logic |
 | 16:00-16:20 | Akira Hasegawa | docker-composeを利用したお手軽サーバー構築 |
 | 16:30-16:50 | SAITO Teppei | 大西・論理学の多値論理 |
-| 17:00-17:20 | 坂井 | ChatGPTの仕組みを理解したい！（１）～単語埋め込み編～ |
-| 17:30-17:50 | 石井 | ~~ChatGPTの仕組みを理解したい！（２）～言語モデル編～~~ |
+| 17:00-17:20 | SAKAI Yoshihiro | ChatGPTの仕組みを理解したい！（１）～単語埋め込み編～ |
+| 17:30-17:50 | ISHII Akira | ~~ChatGPTの仕組みを理解したい！（２）～言語モデル編～~~ |
