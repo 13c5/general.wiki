@@ -5,3 +5,5 @@
 
 発表時間 | 発表者 | 発表題名
 -- | -- | --
+15:30-15:50 | SAITO Teppei | a decreasing measure of simply typed λ-terms (W-measure)
+16:00-16:20 | ADACHI Yuya | Scala のすゝめ
