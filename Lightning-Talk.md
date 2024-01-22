@@ -25,6 +25,7 @@
 
 | 開催日時 | イベントタイトル |
 | --- | --- |
+| 2024/02/11 15:30 | [第18回 Lightning Talk Event by LECS](https://github.com/13c5/general/wiki/%E7%AC%AC18%E5%9B%9E-Lightning-Talk-Event-by-LECS) |
 | 2024/01/20 15:30 | [第17回 Lightning Talk Event by LECS](https://github.com/13c5/general/wiki/%E7%AC%AC17%E5%9B%9E-Lightning-Talk-Event-by-LECS) |
 | 2023/11/25 15:30 | [第16回 Lightning Talk Event by LECS](https://github.com/13c5/general/wiki/%E7%AC%AC16%E5%9B%9E-Lightning-Talk-Event-by-LECS) |
 | 2023/10/21 15:30 | [第15回 Lightning Talk Event by LECS](https://github.com/13c5/general/wiki/%E7%AC%AC15%E5%9B%9E-Lightning-Talk-Event-by-LECS) |
