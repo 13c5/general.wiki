@@ -5,8 +5,6 @@
 
 発表時間 | 発表者 | 発表題名
 -- | -- | --
-| 15:30-15:50 | John Doe | UNTITLE |
-| 16:00-16:20 | John Doe | UNTITLE |
-| 16:30-16:50 | John Doe | UNTITLE |
-| 17:00-17:20 | John Doe | UNTITLE |
-| 17:30-17:50 | John Doe | UNTITLE |
+| 15:30-15:50 | SAITO Teppei | 論文紹介: A characterization of implicational axiom schema playing the role of Peirce's law in intuitionistic logic |
+| 16:00-16:20 | KUBONO Yudai | BDI logicⅡ |
+| 16:30-16:50 | ADACHI Yuya | Notion 実践入門 |
