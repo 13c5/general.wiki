@@ -7,4 +7,4 @@
 -- | -- | --
 | 15:30-15:50 | SAITO Teppei | WQO 入門２　ヒグマンの補題 |
 | 16:00-16:20 | HASEGAWA Akira | Linear Typesとプログラミング言語Rustについて |
-| 16:30-16:50 | ADACHI Yuya | UNTITLED |
+| 16:30-16:50 | ADACHI Yuya | Scala でも データ分析したい！！ |
