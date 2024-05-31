@@ -3,6 +3,3 @@
   * 開催時間：2024年06月22日 (土) 15:30～
   * 開催場所：JAIST 青木研究室 (情報棟 7F) + [Discord](https://github.com/13c5/general/wiki/Discord)
   * プログラム: TBA
-
-発表時間 | 発表者 | 発表題名
--- | -- | --
