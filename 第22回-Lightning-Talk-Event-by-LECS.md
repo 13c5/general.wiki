@@ -5,5 +5,6 @@
 
 発表時間 | 発表者 | 発表題名
 -- | -- | --
-| 15:30-15:50 | KUBONO Yudai | 認識論における知識に関する議論を概観するⅠ |
+| 15:30-15:50 | KUBONO Yudai | Introduction to EpistemologyⅠ |
 | 16:00-16:20 | ADACHI Yuya | Scala のビルドツール作ったら想像以上に難しかった話 |
+| 16:30-16:50 | ICHKURA Kaito | Banach-Tarski paradox 入門2 |
