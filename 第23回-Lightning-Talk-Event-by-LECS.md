@@ -5,5 +5,5 @@
 
 発表時間 | 発表者 | 発表題名
 -- | -- | --
--- | SAITO Teppei | WQO 入門３ クラスカルの木定理
--- | KUBONO Yudai | Introduction to Epistemology Ⅱ
+| SAITO Teppei | WQO 入門３ クラスカルの木定理
+| KUBONO Yudai | Introduction to Epistemology Ⅱ
