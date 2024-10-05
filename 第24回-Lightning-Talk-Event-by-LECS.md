@@ -8,5 +8,4 @@
 発表時間 | 発表者 | 発表題名
 -- | -- | --
 | 15:30-15:50 | SAITO Teppei | 領域計算量クラス入門　|
-| 16:00-16:20 | ADACHI Yuya | Stable Diffusion を触ってみたよ |
-| 16:30-16:50 | KUBONO Yudai | Introduction to Epistemology Ⅲ |
+| 16:00-16:20 | KUBONO Yudai | Introduction to Epistemology Ⅲ |
