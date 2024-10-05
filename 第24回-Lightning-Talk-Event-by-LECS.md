@@ -9,5 +9,4 @@
 -- | -- | --
 | 15:30-15:50 | SAITO Teppei | 領域計算量クラス入門　|
 | 16:00-16:20 | ADACHI Yuya | Stable Diffusion を触ってみたよ |
-| 16:30-16:50 | SAKAI Yoshihiro | ぷれぜんたいぜん (1) |
-| 17:00-17:20 | KUBONO Yudai | Introduction to Epistemology Ⅲ |
+| 16:30-16:50 | KUBONO Yudai | Introduction to Epistemology Ⅲ |
