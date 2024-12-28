@@ -5,3 +5,6 @@
 
 発表時間 | 発表者 | 発表題名
 -- | -- | --
+| 15:30-15:50 | SAITO Teppei | NL = coNL |
+| 16:00-16:20 | HASEGAWA Akira | Falsification-driven Verification |
+| 16:30-16:50 | KUBONO Yudai | Expressivity of Epistemic Logics Ⅰ |
