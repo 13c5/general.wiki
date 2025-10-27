@@ -6,4 +6,4 @@
 発表時間 | 発表者 | 発表題名
 -- | -- | --
 | 15:30-15:50 | HASEGAWA Akira | Process Mining |
-| 16:00-16:20 | KAKISHITA Sinai |  |
+| 16:00-16:20 | KAKISHITA Sinai | Rust製TLSFアロケータの形式検証 |
