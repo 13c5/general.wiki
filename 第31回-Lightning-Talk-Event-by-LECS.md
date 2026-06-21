@@ -6,6 +6,6 @@
 発表時間 | 発表者 | 発表題名
 -- | -- | --
 | 15:30-15:50 | OTSUKA Yuki | JAISTの授業の個人的な演習でCNをちょっと使ってみた感想 |
-| 16:00-16:20 | KAKISHITA Sinai | 分離論理の嬉しさについて(仮) |
+| 16:00-16:20 | KAKISHITA Sinai | Rust製メモリアロケータの形式検証 |
 | 16:30-16:50 | SAITO Teppei | 証明をめぐる論争の具体例 |
 | 17:00-17:20 | KUBONO Yudai | PythonのResult型で見るモナドとKleisli圏 |
